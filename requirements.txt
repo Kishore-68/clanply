@@ -1,0 +1,8 @@
+google-genai
+python-dotenv
+pyautogui
+pywin32; sys_platform == "win32"
+pytest
+mss
+numpy
+opencv-python
